@@ -1,0 +1,6 @@
+Prepared: 28 December 2026
+Student: Sai Kashik
+College: CVR College
+Course: Cyber Security
+
+This package contains a report template, safe lab commands, diagrams, and evidence/result templates. It does not contain fabricated reconnaissance results. Complete all tasks only within authorized scope and add genuine screenshots and observations before final submission.

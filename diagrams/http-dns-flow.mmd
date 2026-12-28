@@ -1,0 +1,12 @@
+sequenceDiagram
+  participant B as Browser
+  participant R as DNS Resolver
+  participant S as Web Server
+  B->>B: Check local/browser DNS cache
+  B->>R: Resolve hostname if needed
+  R-->>B: Return IP address
+  B->>S: Establish TCP connection
+  B->>S: TLS handshake for HTTPS
+  B->>S: Send HTTP request over connection
+  S-->>B: HTTP status, headers, response body
+  B->>B: Follow Location if response redirects

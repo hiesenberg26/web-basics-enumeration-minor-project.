@@ -1,0 +1,8 @@
+# Passive-only workflow — authorized domain research only
+# 1. Query CT logs manually at https://crt.sh/?q=%25.YOUR_AUTHORIZED_DOMAIN
+# 2. Passive Subfinder collection:
+subfinder -d YOUR_AUTHORIZED_DOMAIN -silent
+# 3. Search-engine query (run manually):
+# site:YOUR_AUTHORIZED_DOMAIN
+# Record sources and dates; normalize and deduplicate.
+# Do not add active DNS brute-force or direct HTTP probing to this task.

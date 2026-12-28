@@ -1,0 +1,13 @@
+flowchart TD
+  A[Confirm written authorization and scope] --> B[HTTP and DNS fundamentals]
+  B --> C[Passive sources: CT logs, passive Subfinder, search engine]
+  C --> D[Normalize and deduplicate hostname list]
+  D --> E{Active DNS enumeration explicitly in scope?}
+  E -- No --> F[Stop active DNS step; document limitation]
+  E -- Yes --> G[Low-rate DNS brute-force on approved domain]
+  G --> H[Validate candidates within scope]
+  F --> I[Directory/content discovery on local lab]
+  H --> I
+  I --> J[Wayback and robots.txt review]
+  J --> K[Consolidated attack-surface report]
+  K --> L[Evidence review, redaction, secure submission]

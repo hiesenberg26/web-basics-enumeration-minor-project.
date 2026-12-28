@@ -1,0 +1,7 @@
+# ACTIVE CONTENT DISCOVERY — local lab only.
+# Ensure OWASP Juice Shop is running locally at http://127.0.0.1:3000.
+# Use a locally available wordlist; do not point this command at public sites.
+gobuster dir -u http://127.0.0.1:3000 -w YOUR_LOCAL_WORDLIST -t 5
+
+# Check robots.txt manually in the local browser:
+# http://127.0.0.1:3000/robots.txt

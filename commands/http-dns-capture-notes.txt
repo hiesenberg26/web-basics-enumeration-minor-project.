@@ -1,0 +1,11 @@
+# HTTP/DNS capture workflow
+1. Open browser Developer Tools -> Network.
+2. Enable Preserve log if observing redirects.
+3. Reload the authorized page or local lab.
+4. Select the main document request.
+5. Record method, URL, scheme, host, port, path, query, request headers,
+   status code, response headers, and redirect Location if present.
+6. Redact Cookie, Set-Cookie, Authorization, tokens, and personal data
+   before screenshots are added to a repository.
+7. Explain that DNS resolution occurs before the client can connect to
+   the hostname's IP address; HTTPS then negotiates TLS before encrypted HTTP.

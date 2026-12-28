@@ -1,0 +1,8 @@
+# ACTIVE: use only where written authorization explicitly permits DNS brute-forcing.
+# Replace placeholders only with the mentor-approved domain and approved wordlist.
+# Keep the rate/thread count low and honor scope/rate limits.
+gobuster dns -d YOUR_AUTHORIZED_DOMAIN -w YOUR_APPROVED_WORDLIST -t 5
+
+# Validation is also active. Perform only if the authorization includes it.
+# Example single-host DNS lookup:
+nslookup HOSTNAME.YOUR_AUTHORIZED_DOMAIN
